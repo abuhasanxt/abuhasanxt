@@ -1,5 +1,5 @@
 <!-- Banner -->
-![GitHub Banner]([https://i.ibb.co/ZhGfT2S/github-banner.png](https://i.ibb.co.com/jZHRr8M8/Purple-Abstract-Graphic-Design-Linked-In-Article-Cover-Image.png))
+![GitHub Banner](https://i.ibb.co.com/jZHRr8M8/Purple-Abstract-Graphic-Design-Linked-In-Article-Cover-Image.png)
 
 # 👋 Hi, I'm Md Abu Hasan  
 **💻 Frontend Web Developer | Skilled in JavaScript, React, Node.js**  
@@ -42,7 +42,7 @@ I enjoy learning new technologies and applying them to solve real-world problems
 ---
 
 ## 🌐 Connect with Me  
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abuhasanxt](https://www.linkedin.com/in/abu-hasan8)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abu-hasan8) 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abuhasanxt)  
 
 ---
