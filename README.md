@@ -1,5 +1,5 @@
 <!-- Banner -->
-![GitHub Banner](https://i.ibb.co/ZhGfT2S/github-banner.png)
+![GitHub Banner]([https://i.ibb.co/ZhGfT2S/github-banner.png](https://i.ibb.co.com/jZHRr8M8/Purple-Abstract-Graphic-Design-Linked-In-Article-Cover-Image.png))
 
 # 👋 Hi, I'm Md Abu Hasan  
 **💻 Frontend Web Developer | Skilled in JavaScript, React, Node.js**  
